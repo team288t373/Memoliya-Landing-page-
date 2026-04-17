@@ -108,9 +108,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const header = document.getElementById('header');
     window.addEventListener('scroll', () => {
         if (window.pageYOffset > 100) {
-            header.style.background = 'rgba(11, 10, 16, 0.95)';
+            header.style.background = 'rgba(255, 255, 255, 0.95)';
         } else {
-            header.style.background = 'rgba(11, 10, 16, 0.9)';
+            header.style.background = 'rgba(255, 255, 255, 0.9)';
         }
     }, { passive: true });
 
